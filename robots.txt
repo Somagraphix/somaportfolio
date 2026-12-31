@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap:https://soma-portfolio-bxwi.vercel.app/sitemap.xml
